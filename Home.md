@@ -5,7 +5,7 @@ Group-Magic is an external enrollment plugin for [Moodle 2.0](http://moodle.com)
 
 # Details #
 
-The following feature settings can be configured via  Moodle's [plugin management interface](Installation#Plugin_Management.md):
+The following feature settings can be configured via  Moodle's [plugin management interface](https://docs.moodle.org/en/Installing_plugins):
 
 ## Auto-group maximum group size (Integer) ##
 The plugin will not fill groups which exceed the maximum group size. If no group exists with a size below the maximum size, a new group will be created to add new students. The plugin will **not** remove users from any group that exceeds the maximum group size, so manual overloading of groups is possible.
@@ -18,3 +18,5 @@ If enabled, a new group will be created automatically by the plugin if all exist
 
 ## Use database transaction (Optional) ##
 If enabled, the plugin will attempt to use Moodle's database transaction when adding a student to a group.
+
+
