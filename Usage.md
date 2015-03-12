@@ -4,7 +4,7 @@
 
 Constructor: create instance of the GroupMagic class using an options array.
 
-```
+```php
 $gm = new GroupMagic( $options );
 ```
 
@@ -18,7 +18,7 @@ Option list.
 | useDbTransaction | Use a database transaction when adding user to a group | boolean |
 | autoGroupRole | User role in course to auto-group | int |
 
-```
+```php
 $gm = new GroupMagic( array(
     'maxGroupSize' => 25,
     'groupFillType' => 'seq',
@@ -30,7 +30,7 @@ $gm = new GroupMagic( array(
 
 ## Auto-group method ##
 
-```
+```php
 $gm->addUserToCourseGroups( $userId, $courseId, $roles );
 ```
 
@@ -55,7 +55,7 @@ Create new groups as needed.
 | maxGroupSize | 25 | maximum number of users in a group |
 | autoGroupRole | 5 | 5 = student role in Moodle 2.0 |
 
-```
+```php
 $gm = new GroupMagic( array(
     'maxGroupSize'   => 25,
     'autoGroupRole'  => 5 // student
@@ -71,7 +71,7 @@ For a given user enrolled in a course with the role of student and guest.
 | courseId | 124 | example course id - hypothetical |
 | roles | array( 5, 6 ) | list of roles for user enrolled in course - hypothetical |
 
-```
+```php
 $gm->addUserToCourseGroups( 25, 124, array( 5, 6 ) );
 ```
 
@@ -79,7 +79,7 @@ $gm->addUserToCourseGroups( 25, 124, array( 5, 6 ) );
 
 Use in sync\_user\_enrolments() function after updating enrollment for a user.
 
-```
+```php
 public function sync_user_enrolments( $user ) {
 
     // GroupMagic options can be added to the plugin configuration
