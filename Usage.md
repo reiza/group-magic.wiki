@@ -65,8 +65,9 @@ $gm = new GroupMagic( array(
 ## Auto-group a user enrolled in a course ##
 
 For a given user enrolled in a course with the role of student and guest.
+
 | Property | Value | Description |
-|:---------|:------|:------------|
+|:---------|:------|:------|
 | userId | 25 | example user id - hypothetical |
 | courseId | 124 | example course id - hypothetical |
 | roles | array( 5, 6 ) | list of roles for user enrolled in course - hypothetical |
