@@ -36,11 +36,13 @@ $gm->addUserToCourseGroups( $userId, $courseId, $roles );
 
 Parameters
 
+
 | Parameter | Description | Type |
 |:----------|:------------|:-----|
 | userId | User id | int |
 | courseId  | Course id | int |
 | roles | List of role ids associated with given user and course | array() |
+
 
 # Examples #
 
